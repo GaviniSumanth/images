@@ -52,7 +52,7 @@ RUN set -eux; \
 # Build a minimal init helper that seeds the config on first start.
 # This keeps the runtime image free of a shell while preserving the
 # upstream behaviour for empty bind-mounted /data directories.
-FROM dhi.io/golang:1.27.4-alpine-dev@sha256:72cac473a0b802b521e23a2aed591ad166645729533d6d3db4ce96ae22c697ff AS entrypoint
+FROM dhi.io/golang:1.27.4-alpine-dev@sha256:9b43f1785e8de04a83360162daed0a43e5dcde6a1a5bf0a6f05d153ed5c006b2 AS entrypoint
 
 WORKDIR /src
 

@@ -11,7 +11,7 @@ COPY web/ ./web/
 RUN pnpm --dir web install --frozen-lockfile --ignore-scripts \
     && pnpm --dir web build
 
-FROM dhi.io/golang:1.27.4-alpine-dev@sha256:72cac473a0b802b521e23a2aed591ad166645729533d6d3db4ce96ae22c697ff AS builder
+FROM dhi.io/golang:1.27.4-alpine-dev@sha256:9b43f1785e8de04a83360162daed0a43e5dcde6a1a5bf0a6f05d153ed5c006b2 AS builder
 
 ARG APP_VERSION=unknown
 ARG APP_REVISION=unknown
